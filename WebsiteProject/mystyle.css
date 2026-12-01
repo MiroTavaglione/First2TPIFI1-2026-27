@@ -1,7 +1,13 @@
-body {
-    background-color: #222222;
-}
 
+#registrationForm {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+}
+#registrationForm div {    
+    width: 20%;
+    
+}
 #mainLinks {
     width: 15%;
 }
@@ -11,7 +17,6 @@ body {
 #languageLinks {
     width: 10%;
 }
-
 li a {
     text-decoration: none;
     font-family: "Black Ops One", system-ui;
@@ -19,12 +24,10 @@ li a {
     font-weight: 200px;
     font-size: normal;
 }
-
 .active {
     color:blueviolet;
     background-color: #ecf1ce;
 }
-
 h1 {
     color: #ecf1ce;
     text-align: center;
@@ -33,12 +36,11 @@ h1 {
     font-weight: 5;
     line-height: 100px;
 }
-
 nav{
+    background-color: #222222;
     display: flex;
     justify-content: space-between;
 }
-
 #nav ul {
     display: flex;
     list-style-type: none;
@@ -52,7 +54,6 @@ nav{
     width: 15%;
     height: 20px;
 }
-
 .AllItems {
     display: flex;
     flex-wrap: wrap;
@@ -63,7 +64,6 @@ nav{
     padding: 10px;
     background-color: #ecf1ce;
 }
-
 .oneItem {
     width: 340px;
     margin: 0;
@@ -73,7 +73,6 @@ nav{
     text-align: center;
     box-sizing: border-box;
 }
-
 .oneItem img {
     width: 300px;
     height: 300px;
