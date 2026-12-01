@@ -47,7 +47,8 @@
             }
             if ($userisOkToBeRegistered) {
                 $fileUser = fopen("Users.csv", "a");
-                $newUserData = $_POST["username"] .";".$_POST["psw"] . ";" . $_POST["emailAddress"] . ";" . 
+                $hashedPassword = password_hash($_POST["psw"], PASSWORD_BCRYPT);
+                $newUserData = $_POST["username"] .";".$hashedPassword . ";" . $_POST["emailAddress"] . ";" . 
                                $_POST["fullName"] . ";" . $_POST["age"] . ";" . $_POST["gender"] . "\n";
                 fputs($fileUser, $newUserData);
                 print("Done! You are now registered. Please go to the login page to log in.");
@@ -61,7 +62,7 @@
 
         <h1>Registration form </h1>
 
-        <form method="Post" id="registrationForm" action="register.php">
+        <form method="Post" id="registrationForm">
             <div>Username: <input type="text" name="username"></div>
 
             <div>Password: <input type="password" name="psw"></div>
